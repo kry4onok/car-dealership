@@ -1,0 +1,11 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003-custom-order-options
+      author: you
+      changes:
+        - sqlFile:
+            path: 003-custom-order-options.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+            stripComments: true
+

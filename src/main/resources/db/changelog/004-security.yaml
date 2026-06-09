@@ -1,0 +1,10 @@
+databaseChangeLog:
+  - changeSet:
+      id: 004-security
+      author: you
+      changes:
+        - sqlFile:
+            path: 004-security.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+            stripComments: true

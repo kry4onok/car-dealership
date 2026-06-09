@@ -1,0 +1,10 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-seed
+      author: you
+      changes:
+        - sqlFile:
+            path: 002-seed.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+            stripComments: true

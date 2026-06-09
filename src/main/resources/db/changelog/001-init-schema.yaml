@@ -1,0 +1,10 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-init-schema
+      author: you
+      changes:
+        - sqlFile:
+            path: 001-init-schema.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+            stripComments: true

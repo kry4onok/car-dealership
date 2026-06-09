@@ -1,0 +1,9 @@
+databaseChangeLog:
+  - changeSet:
+      id: 006-legacy-user-role-nullable
+      author: kry4onok
+      changes:
+        - sqlFile:
+            path: db/changelog/006-legacy-user-role-nullable.sql
+            relativeToChangelogFile: false
+

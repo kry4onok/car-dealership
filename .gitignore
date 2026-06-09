@@ -1,0 +1,31 @@
+# Сборка и зависимости
+.gradle/
+build/
+bin/
+out/
+.gradle-user-home/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Docker и секреты (ВАЖНО!)
+docker/.env
+docker/.env.*
+.env
+.env.*
+!.env.example
+
+# Логи и временные файлы
+*.log
+tmp/
+
+# Система
+.DS_Store
+Thumbs.db
+
+# Оставляем только нужные части Gradle Wrapper
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties

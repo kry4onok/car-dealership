@@ -1,0 +1,11 @@
+databaseChangeLog:
+  - changeSet:
+      id: 005-user-roles
+      author: you
+      changes:
+        - sqlFile:
+            path: 005-user-roles.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+            stripComments: true
+
